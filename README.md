@@ -10,6 +10,8 @@ Für alle, die wie ich zu faul sind, sich durch die Windows-Verwaltung zu klicke
 2. Doppelklicken und die Admin-Abfrage bestätigen
 3. In der Ausgabe muss bei "Kennwort läuft ab" jetzt "Nie" stehen
 
+Falls Windows SmartScreen warnt: Die Datei ist nicht signiert. Mit "Weitere Informationen" → "Trotzdem ausführen" startet sie. Wer unsicher ist, schaut vorher mit dem Editor rein, sie ist kurz.
+
 ## Was die Datei macht
 
 - `net accounts /maxpwage:unlimited`: kein maximales Kennwortalter, gilt für alle lokalen Konten auf dem PC
